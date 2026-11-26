@@ -1,0 +1,10 @@
+// Signature format: 6.0
+// - style=java
+package android.uwb {
+
+  public class UwbFrameworkInitializer {
+    method public static void registerServiceWrappers();
+  }
+
+}
+

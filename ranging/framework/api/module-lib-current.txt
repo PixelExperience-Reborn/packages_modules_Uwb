@@ -1,0 +1,10 @@
+// Signature format: 6.0
+// - style=java
+package android.ranging {
+
+  @FlaggedApi("com.android.ranging.flags.ranging_stack_enabled") public final class RangingFrameworkInitializer {
+    method public static void registerServiceWrappers();
+  }
+
+}
+
